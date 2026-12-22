@@ -11,7 +11,7 @@
   <br>
   <em>Live dimetric inference flow: network r<sup>(t)</sup> → 30D feature matrix X → hidden activation rasters H<sub>1</sub>, H<sub>2</sub> → masked displacement output |Δx, Δy| → updated geometry &amp; live tr(N<sup>+</sup>) reduction.</em>
   <br>
-  <a href="assets/GGNN_Inferencia_Dimetrica.webm">🎬 Download full-resolution video (.webm)</a>
+  <a href="assets/GGNN_Dimetric_Inference.webm">🎬 Download full-resolution video (.webm)</a>
 </p>
 
 ---
@@ -132,7 +132,7 @@ GGNN-FOD/
 │   └── modelo_gnn_multigrafo_general.pt  # Pretrained 30→128→128(Res)→2 PyTorch checkpoint (~86 KB)
 ├── assets/
 │   ├── ggnn_inference_demo.gif           # Autoplay dimetric inference demo for GitHub README (~2.5 MB)
-│   └── GGNN_Inferencia_Dimetrica.webm    # Full-resolution demo video (1480×595)
+│   └── GGNN_Dimetric_Inference.webm    # Full-resolution demo video (1480×595)
 ├── requirements.txt                      # Minimal Python dependencies
 ├── LICENSE                               # MIT License
 └── README.md                             # Bilingual documentation (EN / ES)
@@ -265,7 +265,7 @@ GGNN-FOD/
 │   └── modelo_gnn_multigrafo_general.pt  # Pesos PyTorch entrenados 30→128→128(Res)→2 (~86 KB)
 ├── assets/
 │   ├── ggnn_inference_demo.gif           # Animación dimétrica optimizada para reproducción automática en GitHub (~2.5 MB)
-│   └── GGNN_Inferencia_Dimetrica.webm    # Video original en resolución completa (1480×595)
+│   └── GGNN_Dimetric_Inference.webm    # Video original en resolución completa (1480×595)
 ├── requirements.txt                      # Dependencias mínimas de Python
 ├── LICENSE                               # Licencia MIT
 └── README.md                             # Documentación bilingüe (EN / ES)
